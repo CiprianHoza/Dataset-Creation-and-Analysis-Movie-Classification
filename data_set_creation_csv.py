@@ -3,7 +3,7 @@ import time
 import csv
 import re
 
-api_key="6060c1b0"
+api_key="******"  #can't really put that here now
 input="date_titluri.txt"
 output="dataset_filme.csv"
 
